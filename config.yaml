@@ -1,0 +1,22 @@
+# nero-archive-tool configuration
+
+archive_settings:
+  index_format: "pipe-delimited"
+  encoding: "ascii"
+  max_file_size: 65536
+  
+recovery:
+  output_format: "original"
+  preserve_timestamps: true
+  
+categories:
+  - company_archives
+  - engineering_documents  
+  - schematics
+  - correspondence
+  - financial_records
+  - production_logs
+
+logging:
+  level: INFO
+  file: nero.log
