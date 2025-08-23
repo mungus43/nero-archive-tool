@@ -1,0 +1,18 @@
+# PARTIAL INDEX RECOVERY — nero-archive-tool
+# Source: unknown / acquisition lot 1176
+# Date of acquisition: redacted
+# Format: ID | TYPE | PATH | STATUS
+#
+0001 | company_archives    | corp/founding_docs.bin      | RECOVERED
+0002 | engineering_documents| eng/pcb_rev3_notes.bin     | RECOVERED  
+0003 | schematics          | sch/main_board_r4.bin       | PARTIAL
+0004 | schematics          | sch/control_panel_v2.bin    | PARTIAL
+0005 | cabinet_specification| cab/upright_standard.bin   | RECOVERED
+0006 | cabinet_specification| cab/widebody_variant.bin   | FRAGMENTED
+0007 | production_logs     | prod/run_0076_0083.bin      | RECOVERED
+0008 | correspondence      | cor/re_cease_desist.bin     | RECOVERED
+0009 | financial_records   | fin/q4_1982_liquidation.bin | PARTIAL
+0010 | engineering_documents| eng/sound_board_debug.bin   | MISSING
+#
+# NOTE: 37 additional entries not indexed. Manual scan required.
+# See lot 1176 acquisition manifest for chain of custody.
