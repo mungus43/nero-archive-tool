@@ -1,0 +1,22 @@
+# RECOVERED FRAGMENT — cabinet_specification
+# File: cab/upright_standard.bin
+# Recovery: 94% confidence
+# 
+# WARNING: Partial data. Some fields interpolated from
+# related documents in lot 1176.
+
+PROFILE: williams_widebody
+HEIGHT_MM: 1778
+WIDTH_MM: 660
+DEPTH_MM: 724
+PANEL_COUNT: 10
+MAGNET_COUNT: 12
+ARMATURE: central_spine + cross_arms
+ATTACHMENT: magnetic_boss_recess
+
+# Scale variants found in same lot:
+# SCALE_1_6: 298mm x 110mm x 121mm
+# SCALE_FULL: original dimensions above
+#
+# 6 cabinets share this profile.
+# See INDEX entries 0005, 0006, and lot manifest pp. 4-7.
